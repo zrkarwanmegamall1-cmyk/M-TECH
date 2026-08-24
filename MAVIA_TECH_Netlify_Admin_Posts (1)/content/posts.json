@@ -1,0 +1,12 @@
+{
+  "posts": [
+    {
+      "title": "Welcome to M TECH",
+      "date": "2026-08-24T15:00:00+05:00",
+      "category": "Announcement",
+      "image": "",
+      "excerpt": "Welcome to M TECH — Innovation Beyond Limits. This is your first editable post.",
+      "body": "Use the M TECH admin panel to publish news, projects, tips and announcements."
+    }
+  ]
+}

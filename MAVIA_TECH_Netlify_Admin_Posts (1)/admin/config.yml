@@ -1,0 +1,27 @@
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/maviatech
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "content"
+    label: "Website Content"
+    files:
+      - label: "Posts"
+        name: "posts"
+        file: "content/posts.json"
+        fields:
+          - label: "Posts"
+            name: "posts"
+            widget: "list"
+            summary: "{{title}} — {{date}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Publish Date", name: "date", widget: "datetime" }
+              - { label: "Category", name: "category", widget: "string", default: "M TECH" }
+              - { label: "Image", name: "image", widget: "image", required: false }
+              - { label: "Short Description", name: "excerpt", widget: "text" }
+              - { label: "Full Post", name: "body", widget: "markdown" }
